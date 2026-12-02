@@ -214,7 +214,7 @@ def montar_rascunho(
     outlook, emails, ufsigla, detentora, id_detentora, caminhos_imagens
 ):
     mail = outlook.CreateItem(0)
-    mail.CC = "jobson.silva@telefonica.com"
+    mail.CC = "jobson.silva@telefonica.com; Ricardo.LCardoso@telefonica.com"
     mail.To = ";".join(emails)
     mail.Subject = f"Solicitação de Poda - Site {ufsigla}"
     mail.HTMLBody = HTML_TEMPLATE.format(
